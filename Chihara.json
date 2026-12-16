@@ -102,11 +102,19 @@
       }
     },
     "109.1": {
-      "title": "Are you trying hard today, Chihara-san?",
+      "title": "Are you trying hard today, Chihara-san? (Part 1)",
       "volume": "",
       "last_updated": "1797370616",
       "groups": {
         "": "/proxy/api/imgchest/chapter/9p4n5rwez4n"
+      }
+    },
+    "109.2": {
+      "title": "Are you trying hard today, Chihara-san? (Part 2)",
+      "volume": "",
+      "last_updated": "1797407744",
+      "groups": {
+        "": "/proxy/api/imgchest/chapter/6eyrpe6wx4p"
       }
     }
   }
